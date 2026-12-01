@@ -1,14 +1,70 @@
+# Python cache and compiled files
 __pycache__/
+*.py[cod]
+*$py.class
 .pytest_cache/
-*.db
-reports/
-.venv/
+.mypy_cache/
+.ruff_cache/
 
+# Virtual environments
 .venv/
+venv/
+env/
+
+# Environment variables and secrets
 .env
-*.db
-reports/
-.pytest_cache/
-__pycache__/
+.env.*
+!.env.example
+secrets.json
+credentials.json
+*.pem
+*.key
 
+# Local databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Test reports and coverage
+reports/
+allure-results/
+allure-report/
+.coverage
+.coverage.*
+htmlcov/
+output.xml
+log.html
+report.html
+
+# Application logs and local history
+*.log
+.dataguard/
+
+# Build and distribution
+build/
+dist/
 *.spec
+*.exe
+*.egg-info/
+*.whl
+
+# IDE settings
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
