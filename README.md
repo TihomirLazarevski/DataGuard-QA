@@ -51,6 +51,6 @@ MIT license; retain the existing repository LICENSE.
 
 ## Professional Edition 2.0
 
-**Author and maintainer:** Tihomir Lazarevski — tihecot@gmail.com. MIT licensed. Developed with AI assistance.
+**Author and maintainer:** Tihomir Lazarevski — tihecot@gmail.com. MIT licensed.
 
 Run `python launch.py` (Tkinter is included with standard Windows Python). The desktop UI offers connection configuration, a read-only SQLite query editor, JSON rule editing, validation dashboard, schema inspection/comparison, local run history and HTML/CSV/JSON/PDF export. Install `reportlab` for PDF export. Generate a clean or faulty synthetic demo using Connections, then run Test Suites. The demo has 1,000 customers and 3,000 orders. History is stored under `~/.dataguard` and may contain sensitive query results; use synthetic data for public demos. Remote URLs are not persisted; use least-privilege read-only credentials. Remote SQL execution is not a security sandbox. The GUI runs queries synchronously; use bounded queries on small datasets. Remote adapters, GUI interaction, Windows packaging and GitHub CI require environment-specific verification. `build-windows.bat` builds an executable locally; no prebuilt executable is supplied. SQL Server requires a separately installed ODBC driver. The original CLI and rules remain available.
