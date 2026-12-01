@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Customer count",
+    "sql": "SELECT COUNT(*) FROM customers",
+    "expected": 2
+  },
+  {
+    "name": "Order count",
+    "sql": "SELECT COUNT(*) FROM orders",
+    "expected": 2
+  },
+  {
+    "name": "Duplicate emails",
+    "sql": "SELECT COUNT(*)-COUNT(DISTINCT email) FROM customers",
+    "expected": 0
+  },
+  {
+    "name": "Null emails",
+    "sql": "SELECT COUNT(*) FROM customers WHERE email IS NULL",
+    "expected": 0
+  },
+  {
+    "name": "Orphan orders",
+    "sql": "SELECT COUNT(*) FROM orders o LEFT JOIN customers c ON c.id=o.customer_id WHERE c.id IS NULL",
+    "expected": 0
+  },
+  {
+    "name": "Negative amounts",
+    "sql": "SELECT COUNT(*) FROM orders WHERE amount<0",
+    "expected": 0
+  },
+  {
+    "name": "Total amount",
+    "sql": "SELECT SUM(amount) FROM orders",
+    "expected": 300
+  },
+  {
+    "name": "Customer schema",
+    "sql": "SELECT COUNT(*) FROM pragma_table_info('customers')",
+    "expected": 2
+  },
+  {
+    "name": "Order schema",
+    "sql": "SELECT COUNT(*) FROM pragma_table_info('orders')",
+    "expected": 3
+  },
+  {
+    "name": "Foreign key violations",
+    "sql": "SELECT COUNT(*) FROM pragma_foreign_key_check",
+    "expected": 0
+  }
+]
