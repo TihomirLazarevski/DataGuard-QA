@@ -1,5 +1,5 @@
 """Local dashboard services. Maintainer: Tihomir Lazarevski."""
-import csv,json,sqlite3,html,datetime
+import csv,json,sqlite3,html,datetime,re
 from pathlib import Path
 from contextlib import contextmanager,closing
 from .engine import connect,validate
@@ -16,7 +16,7 @@ def database(target,remote=False):
             with engine.connect() as db: yield db
         finally: engine.dispose()
 def query(db,sql):
-    if not sql.lstrip().upper().startswith(('SELECT ','WITH ')): raise ValueError('Use SELECT or WITH only')
+    if not re.match(r'^\s*(SELECT|WITH)\b', sql, re.IGNORECASE): raise ValueError('Use SELECT or WITH only')
     cur=db.exec_driver_sql(sql) if hasattr(db,'exec_driver_sql') else db.execute(sql)
     return list(cur.keys() if hasattr(cur,'keys') else [x[0] for x in cur.description]),cur.fetchmany(500)
 def schema(db):

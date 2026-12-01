@@ -10,7 +10,7 @@
 [![CI](https://github.com/TihomirLazarevski/DataGuard-QA/actions/workflows/ci.yml/badge.svg)](https://github.com/TihomirLazarevski/DataGuard-QA/actions)
 [![Windows Build](https://github.com/TihomirLazarevski/DataGuard-QA/actions/workflows/windows-build.yml/badge.svg)](https://github.com/TihomirLazarevski/DataGuard-QA/actions)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
-![Tests](https://img.shields.io/badge/Tests-108%20Passed-brightgreen)
+![Tests](https://img.shields.io/badge/Tests-128%20Passed-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Platform](https://img.shields.io/badge/Platform-Windows-blue)
 ![Status](https://img.shields.io/badge/Status-Active-success)
@@ -242,13 +242,13 @@ SQL Server requires a separately installed ODBC driver. Use database-specific SQ
 
 | Validation | Result |
 |---|---|
-| Local automated tests | 108 passed |
+| Local automated tests | 128 passed |
 | Demo SQL checks | 10 passed in earlier baseline |
 | GitHub Actions CI | Passed |
 | Windows executable build | Passed |
 | External database integration tests | Pending |
 
-The automated test count includes parameterized cases and data roundtrip checks, not 108 distinct business scenarios.
+The automated test count includes parameterized cases and data roundtrip checks, not 128 distinct business scenarios.
 
 Run the automated test suite:
 

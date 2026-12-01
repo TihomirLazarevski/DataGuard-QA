@@ -19,7 +19,7 @@ class App:
         self.tree.tag_configure('FAIL',foreground='#dc2626'); self.tree.tag_configure('PASS',foreground='#16803c')
         p=self.pages['Schema']; self.btn(p,'Inspect schema',self.inspect); self.btn(p,'Compare with another SQLite file',self.diff); self.schema_text=tk.Text(p); self.schema_text.pack(fill='both',expand=True)
         p=self.pages['History']; self.btn(p,'Refresh history',self.refresh); self.history_text=tk.Text(p); self.history_text.pack(fill='both',expand=True); self.refresh()
-        p=self.pages['About']; ttk.Label(p,text=f'DataGuard QA 2.0.0\n\nAuthor & Maintainer: {AUTHOR}\nContact: {EMAIL}\nMIT License\nGitHub: TihomirLazarevski/DataGuard-QA\n\nUse only authorized databases.',font=('Segoe UI',14)).pack(anchor='w')
+        p=self.pages['About']; ttk.Label(p,text=f'DataGuard QA 2.0.1\n\nAuthor & Maintainer: {AUTHOR}\nContact: {EMAIL}\nMIT License\nGitHub: TihomirLazarevski/DataGuard-QA\n\nUse only authorized databases.',font=('Segoe UI',14)).pack(anchor='w')
         ttk.Label(root,text=f'© 2026 {AUTHOR}  •  Local database quality engineering',padding=10).pack(anchor='w'); self.theme()
     def btn(self,p,label,fn): ttk.Button(p,text=label,command=lambda:self.safe(fn)).pack(anchor='w',pady=4)
     def safe(self,fn):

@@ -1,4 +1,4 @@
-import sqlite3, time
+import sqlite3, time, re
 from pathlib import Path
 
 def connect(path):
@@ -14,7 +14,7 @@ def validate(db, rules):
         result={'name':rule['name'],'expected':rule['expected']}
         try:
             sql=rule['sql']; op=rule.get('operator','eq')
-            if not sql.lstrip().upper().startswith(('SELECT ','WITH ')):
+            if not re.match(r'^\s*(SELECT|WITH)\b', sql, re.IGNORECASE):
                 raise ValueError('Only SELECT or WITH queries are supported')
             if hasattr(db,'exec_driver_sql'):
                 cursor=db.exec_driver_sql(sql)
