@@ -31,6 +31,40 @@ DataGuard QA simplifies database testing by combining automated SQL validation, 
 
 The project provides both a graphical desktop application and a command-line interface, allowing engineers to perform exploratory database testing and integrate automated validations into existing QA workflows.
 
+## Application Screenshots
+
+### Clean Database Validation
+
+Successful execution of database quality checks against a clean synthetic dataset.
+
+![Clean Database Dashboard](docs/screenshots/dashboard.png)
+
+### Defect Detection
+
+Database validation against a synthetic dataset containing intentional data quality issues.
+
+![Faulty Database Dashboard](docs/screenshots/dashboard-faulty.png)
+
+### SQL Query Editor
+
+SQL execution with joins, aggregation, grouping and sorting.
+
+![SQL Editor](docs/screenshots/sql-editor.png)
+
+### Custom Test Suites
+
+Reusable JSON-based SQL validation rules.
+
+![Test Suites](docs/screenshots/test-suites.png)
+
+### Database Schema Inspection
+
+Database tables, columns and data type inspection.
+
+![Schema Inspection](docs/screenshots/schema.png)
+
+---
+
 ## Key Features
 
 | Feature | Description |
@@ -351,3 +385,4 @@ Copyright 2026 Tihomir Lazarevski
 If you find this project useful, consider giving it a star.
 
 </div>
+
